@@ -5,6 +5,8 @@ There are two active streams:
 * stream of quotes (small payload but 100k events per seconds)
 * stream of orders (small payload, 2k events per seconds)
 
+Stream is just an abstraction. It is assumed to be easily plugged to any type of framework.
+
 ## Benchmark
 It's a simple function that requires an order and a quote: benchmark = f(order, quote).
 
@@ -14,4 +16,4 @@ Benchmark should be applied to a trade and all quotes happened in between [10 mi
 Create a stream of benchmark results. Each new quote should produce a new benchmark for trades that are currently evaluated. Moreover, as soon as a new trade appears, benchmark results should be streamed for quotes from [10 minutes before the trade, now] time frame.
 
 ## Historical mode
-Add an ability to analyze the data in the past.
+Add an ability to analyze the data in the past on demand.
