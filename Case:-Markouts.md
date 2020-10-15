@@ -6,7 +6,8 @@ There are two active streams:
 * stream of orders (small payload, 2k events per seconds)
 
 ## Benchmark
-It's a simple function that requires an order and a quote: benchmark = f(order, quote)
+It's a simple function that requires an order and a quote: benchmark = f(order, quote).
+
 Benchmark should be applied to a trade and all quotes happened in between [10 minutes before the trade, 10 minutes after the trade]. 
 
 ## Near-realtime mode
